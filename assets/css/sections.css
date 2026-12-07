@@ -80,6 +80,12 @@
 .intro-row h2 { margin-top: 0; }
 .intro-row .lead { margin-top: 14px; }
 
+/* FAQ row: image | questions | ask-us */
+.intro-row--faq { grid-template-columns: 0.8fr 1.3fr 0.9fr; align-items: start; }
+.intro-row--faq .media { grid-column: 1; }
+.intro-row--faq > :nth-child(2) { grid-column: 2; }
+.intro-row--faq > :nth-child(3) { grid-column: 3; }
+
 .hours-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md); padding: clamp(22px, 3vw, 30px); display: grid; gap: 14px; }
 .hours-card h3 { font-size: 1.3rem; }
 .hours-card .hours { font-size: 0.9rem; }
@@ -170,10 +176,15 @@
 @media (max-width: 900px) {
   .appointment-strip__inner { grid-template-columns: 1fr; justify-items: start; }
   .intro-row, .approach, .testi-band, .booking { grid-template-columns: 1fr; }
+  .intro-row--faq { grid-template-columns: 1fr; }
+  .intro-row--faq .media { display: none; }
+  .intro-row--faq > :nth-child(2), .intro-row--faq > :nth-child(3) { grid-column: auto; }
   .intro-row--media-right .intro-row__media { order: 0; }
   .post-row { grid-template-columns: 1fr; }
   .faq-grid { grid-template-columns: 1fr; }
   .faq-grid .media { display: none; }
+  /* keep entrance motion vertical on narrow screens so nothing widens the page */
+  [data-reveal="left"], [data-reveal="right"] { transform: translateY(24px); }
 }
 @media (max-width: 640px) {
   .service-tiles, .why-grid, .case-grid { grid-template-columns: 1fr; }

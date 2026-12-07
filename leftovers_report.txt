@@ -1,0 +1,5 @@
+assets/js\i18n.js
+  [\$] line 60:     var trail = raw.match(/\s*$/)[0];     node.nodeValue = le
+assets/js\main.js
+  [\$] line 242: !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(input.value.trim())) { 
+  [\$] line 270: !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(input.value.trim())) { 
