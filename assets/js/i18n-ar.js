@@ -412,4 +412,5 @@ window.SANA_I18N.ar = {
   "One useful email a month.": "رسالة مفيدة واحدة شهريًا.",
   "Movement tips, new research and clinic news - written by practitioners, not marketers. Unsubscribe anytime.": "نصائح حركة، أبحاث جديدة وأخبار العيادة - يكتبها ممارسون، لا مسوّقون. بإمكانك إلغاء الاشتراك في أي وقت.",
   "Subscribe": "اشترك",
+  "Women's health care at Sana": "رعاية صحة المرأة في سانا",
 };

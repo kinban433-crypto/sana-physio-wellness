@@ -408,4 +408,5 @@ window.SANA_I18N.fr = {
   "Movement tips, new research and clinic news - written by practitioners, not marketers. Unsubscribe anytime.": "Conseils de mouvement, nouvelles recherches et actualités de la clinique - écrits par des praticiens, pas des marketeurs. Désabonnement à tout moment.",
   "Subscribe": "S'abonner",
   "I'm interested in": "Je suis intéressé(e) par",
+  "Women's health care at Sana": "Soins de santé des femmes chez Sana",
 };
