@@ -1,0 +1,62 @@
+
+=== index.html: 28 missing AR, 29 missing FR ===
+[AR FR] ============ 1. HERO SLIDER ============
+[AR FR] ============ 2. APPOINTMENT STRIP ============
+[AR FR] ============ 3. INTRO ROWS ============
+[AR FR] 3a. about row
+[AR FR] 3b. studio + hours row
+[AR FR] 3c. approach tabs row
+[AR FR] 4. services tiles
+[AR FR] 5. why choose
+[AR FR] 7. case studies
+[AR FR] 8. testimonials band
+[AR FR] SK
+[AR FR] Salma K.
+[AR FR] KB
+[AR FR] Karim B.
+[AR FR] IT
+[AR FR] Imane T.
+[AR FR] AM
+[AR FR] Amina M.
+[AR FR] 9. about split
+[AR FR] 10. second services band
+[AR FR] 11. journal grid
+[AR FR] 13. insurer strip
+[AR FR] CNSS
+[AR FR] CNOPS
+[AR FR] AXA Maroc
+[AR FR] Sanlam
+[AR FR] Wafa Assurance
+[AR FR] Allianz Maroc
+[   FR] Casablanca 20060
+
+=== services.html: 0 missing AR, 4 missing FR ===
+[   FR] 60 min
+[   FR] 45-90 min
+[   FR] 50 min
+[   FR] Casablanca 20060
+
+=== about.html: 13 missing AR, 14 missing FR ===
+[AR FR] Values
+[AR FR] Stats
+[AR FR] Timeline + space
+[AR FR] Team
+[AR FR] Salma Bennani
+[AR FR] Youssef El Amrani
+[AR FR] Imane Alaoui
+[AR FR] Karim Benjelloun
+[AR FR] Nadia Chraibi
+[AR FR] Yasmine Bennis
+[AR FR] Hamza Tazi
+[AR FR] Leila El Fassi
+[AR FR] CTA
+[   FR] Casablanca 20060
+
+=== blog.html: 3 missing AR, 4 missing FR ===
+[AR FR] KB
+[AR FR] Karim Benjelloun
+[AR FR] Categories
+[   FR] Casablanca 20060
+
+=== contact.html: 0 missing AR, 1 missing FR ===
+[   FR] Casablanca 20060
