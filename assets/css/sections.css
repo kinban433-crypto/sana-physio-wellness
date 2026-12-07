@@ -54,12 +54,21 @@
 }
 .hero-slider__dots { display: flex; gap: 8px; }
 .hero-slider__dot {
-  width: 30px; height: 3px;
-  border: 0; border-radius: 99px;
-  background: rgba(246, 239, 230, 0.35);
-  transition: width 0.3s, background 0.3s;
+  position: relative;
+  width: 30px; height: 22px;
+  border: 0; padding: 0; background: transparent;
+  transition: width 0.3s;
 }
-.hero-slider__dot.is-active { background: var(--sand); width: 46px; }
+.hero-slider__dot::after {
+  content: "";
+  position: absolute; left: 0; right: 0; top: 50%;
+  height: 3px; transform: translateY(-50%);
+  border-radius: 99px;
+  background: rgba(246, 239, 230, 0.35);
+  transition: background 0.3s;
+}
+.hero-slider__dot.is-active { width: 46px; }
+.hero-slider__dot.is-active::after { background: var(--sand); }
 .hero-slider__arrows { display: flex; gap: 8px; }
 .hero-slider__arrow { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(246, 239, 230, 0.35); background: transparent; color: var(--sand); display: grid; place-items: center; transition: background 0.3s, color 0.3s; }
 .hero-slider__arrow:hover { background: var(--sand); color: var(--ink); }
@@ -152,7 +161,7 @@
 .case-tile p { font-size: 0.78rem; color: rgba(251, 248, 242, 0.75); }
 
 /* ---------- Testimonials band ---------- */
-.testi-band { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.testi-band { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
 .testi-band .media { aspect-ratio: 4 / 3.6; }
 .testi-band .testimonial { max-width: none; }
 
@@ -201,11 +210,12 @@
 }
 @media (max-width: 900px) {
   .appointment-strip__inner { grid-template-columns: 1fr; justify-items: start; }
-  .intro-row, .approach, .testi-band, .booking { grid-template-columns: 1fr; }
-  .intro-row--faq { grid-template-columns: 1fr; }
+  .intro-row, .approach, .testi-band, .booking { grid-template-columns: minmax(0, 1fr); }
+  .intro-row--faq { grid-template-columns: minmax(0, 1fr); }
   .intro-row--faq .media { display: none; }
   .intro-row--faq > :nth-child(2), .intro-row--faq > :nth-child(3) { grid-column: auto; }
   .intro-row--media-right .intro-row__media { order: 0; }
+  .intro-row > *, .testi-band > * { min-width: 0; }
   .post-row { grid-template-columns: 1fr; }
   .faq-grid { grid-template-columns: 1fr; }
   .faq-grid .media { display: none; }
