@@ -3,7 +3,7 @@ window.SANA_I18N.fr = {
   /* Chrome */
   "Skip to content": "Aller au contenu",
   "New patient sessions available this week - no referral needed.": "Des rendez-vous disponibles cette semaine pour les nouveaux patients - sans ordonnance.",
-  "Physio & Wellness": "Kiné & bien-être",
+  "Physiotherapy": "Kinésithérapie",
   "Home": "Accueil",
   "Services": "Soins",
   "About": "À propos",
@@ -13,13 +13,13 @@ window.SANA_I18N.fr = {
   "Book a visit": "Prendre rendez-vous",
   "Book an appointment": "Prendre rendez-vous",
   "18 Rue Ibn Batouta, Suite 2 - Casablanca": "18 Rue Ibn Batouta, suite 2 - Casablanca",
-  "Sana Physio & Wellness - Physiotherapy, Rehabilitation & Mind-Body Care in Casablanca": "Sana Physio & Wellness - Kinésithérapie, rééducation et soin corps-esprit à Casablanca",
+  "Sana Physiotherapy - Physiotherapy, Rehabilitation & Mind-Body Care in Casablanca": "Sana Physiotherapy - Kinésithérapie, rééducation et soin corps-esprit à Casablanca",
 
   /* Hero */
-  "Physiotherapy - Rehabilitation - Wellness": "Kinésithérapie - Rééducation - Bien-être",
+  "Physiotherapy - Rehabilitation - Manual therapy": "Kinésithérapie - Rééducation - Thérapie manuelle",
   "Move well.": "Bougez bien.",
   "Feel whole.": "Et sentez-vous entier.",
-  "Sana is a physiotherapy and wellness clinic where skilled hands, unhurried time and genuine human care help you recover, rebuild and feel at home in your body.": "Sana est une clinique de kinésithérapie et de bien-être où des mains expertes, du temps sans précipitation et un soin humain véritable vous aident à récupérer, à vous reconstruire et à vous sentir chez vous dans votre corps.",
+  "Sana is a physiotherapy clinic where skilled hands, unhurried time and genuine human care help you recover, rebuild and feel at home in your body.": "Sana est une clinique de kinésithérapie où des mains expertes, du temps sans précipitation et un soin humain véritable vous aident à récupérer, à vous reconstruire et à vous sentir chez vous dans votre corps.",
   "Watch our story": "Découvrir notre histoire",
   "Manual therapy - Acupuncture - Mind-body care": "Thérapie manuelle - Acupuncture - Soin corps-esprit",
   "Care that listens": "Des soins qui écoutent",
@@ -41,8 +41,8 @@ window.SANA_I18N.fr = {
   /* Intro */
   "Welcome to Sana": "Bienvenue chez Sana",
   "Helping you achieve optimal recovery.": "Vous aider à atteindre une récupération optimale.",
-  "We combine hands-on physiotherapy with the slower, kinder side of healing - breath, touch, movement and time.": "Nous associons la kinésithérapie manuelle au versant plus lent et plus doux de la guérison - le souffle, le toucher, le mouvement et le temps.",
-  "Our team of physiotherapists, rehabilitation specialists, an acupuncturist and a mind-body counsellor share one plan for you, so nothing gets lost between appointments.": "Notre équipe de kinésithérapeutes, de spécialistes en rééducation, d'une acupunctrice et d'un conseiller corps-esprit partage un seul plan pour vous : rien ne se perd entre deux rendez-vous.",
+  "We use hands-on physiotherapy and give you time. Breath, touch, movement and rest all help you heal.": "Nous associons la kinésithérapie manuelle au versant plus lent et plus doux de la guérison - le souffle, le toucher, le mouvement et le temps.",
+  "Our physiotherapists, rehab specialists, acupuncturist and mind-body counsellor share one plan for you. Nothing gets lost between visits.": "Notre équipe de kinésithérapeutes, de spécialistes en rééducation, d'une acupunctrice et d'un conseiller corps-esprit partage un seul plan pour vous : rien ne se perd entre deux rendez-vous.",
   "45-60 minute sessions, one practitioner at a time": "Des séances de 45 à 60 minutes, un praticien à la fois",
   "A written plan and honest timeline after the first visit": "Un plan écrit et un délai honnête dès la première visite",
   "More about the clinic": "En savoir plus sur la clinique",
@@ -65,9 +65,9 @@ window.SANA_I18N.fr = {
   "Physiotherapy": "Kinésithérapie",
   "Rehabilitation": "Rééducation",
   "Mind & body": "Corps & esprit",
-  "Hands-on assessment and treatment for back, neck, joint and nerve pain - paired with the exercise that keeps the relief. We look at the whole chain, not just the spot that hurts.": "Bilan et traitement manuels pour les douleurs du dos, de la nuque, des articulations et des nerfs - associés aux exercices qui font durer le soulagement. Nous examinons toute la chaîne, pas seulement l'endroit qui fait mal.",
-  "Structured recovery after injury or surgery: staged strength, mobility and confidence, measured as you go. We follow your surgeon's protocol, not our impatience.": "Une récupération structurée après une blessure ou une chirurgie : force, mobilité et confiance par étapes, mesurées au fur et à mesure. Nous suivons le protocole de votre chirurgien, pas notre impatience.",
-  "Counselling and pain education for the fear, stress and sleep that travel with injury and long-term pain. The nervous system is part of the body too.": "Accompagnement et éducation à la douleur pour la peur, le stress et le sommeil qui vont de pair avec les blessures et les douleurs persistantes. Le système nerveux fait partie du corps, lui aussi.",
+  "We check and treat back, neck, joint and nerve pain by hand - and give you exercises that keep the relief. We look at your whole body, not just the sore spot.": "Bilan et traitement manuels pour les douleurs du dos, de la nuque, des articulations et des nerfs - associés aux exercices qui font durer le soulagement. Nous examinons toute la chaîne, pas seulement l'endroit qui fait mal.",
+  "Recovery after injury or surgery, step by step: strength, movement and confidence, measured as you go. We follow your surgeon's plan.": "Une récupération structurée après une blessure ou une chirurgie : force, mobilité et confiance par étapes, mesurées au fur et à mesure. Nous suivons le protocole de votre chirurgien, pas notre impatience.",
+  "Talk and learning about pain for the fear, stress and sleep that come with injury and long-term pain. Your nervous system is part of your body too.": "Accompagnement et éducation à la douleur pour la peur, le stress et le sommeil qui vont de pair avec les blessures et les douleurs persistantes. Le système nerveux fait partie du corps, lui aussi.",
   "Learn more about our care": "En savoir plus sur nos soins",
 
   /* Services tiles */
@@ -146,9 +146,9 @@ window.SANA_I18N.fr = {
 
   /* About split */
   "About Sana": "À propos de Sana",
-  "Time-tested care, quietly delivered.": "Des soins éprouvés, offerts avec discrétion.",
-  "We focus on restoring function and reducing pain - with people who know your name. Movement, hands-on care and honest conversation, in whatever mix your recovery needs.": "Nous cherchons à restaurer la fonction et à réduire la douleur - avec des personnes qui connaissent votre nom. Mouvement, soins manuels et conversation honnête, dans le dosage que demande votre récupération.",
-  "Since 2009 our practitioners have combined evidence-led physiotherapy with the human side of healing. One shared plan, written with you, reviewed as you go.": "Depuis 2009, nos praticiens allient une kinésithérapie fondée sur les preuves à la dimension humaine de la guérison. Un plan partagé, écrit avec vous, révisé au fil du parcours.",
+  "Care that works, given calmly.": "Des soins éprouvés, offerts avec discrétion.",
+  "We help you move and feel better - with people who know your name. Movement, hands-on care and honest talk, in the mix your recovery needs.": "Nous cherchons à restaurer la fonction et à réduire la douleur - avec des personnes qui connaissent votre nom. Mouvement, soins manuels et conversation honnête, dans le dosage que demande votre récupération.",
+  "Since 2009 we have combined proven physiotherapy with the human side of healing. One shared plan, written with you and reviewed as you go.": "Depuis 2009, nos praticiens allient une kinésithérapie fondée sur les preuves à la dimension humaine de la guérison. Un plan partagé, écrit avec vous, révisé au fil du parcours.",
   "Expert physiotherapy": "Kinésithérapie experte",
   "Rehabilitation programs": "Programmes de rééducation",
   "Learn more about us": "En savoir plus sur nous",
@@ -210,7 +210,7 @@ window.SANA_I18N.fr = {
   "Demo form - nothing leaves your browser.": "Formulaire de démonstration - rien ne quitte votre navigateur.",
 
   /* Footer */
-  "A physiotherapy and wellness clinic for movement, mind and recovery - caring for Casablanca since 2009.": "Une clinique de kinésithérapie et de bien-être pour le mouvement, l'esprit et la récupération - au service de Casablanca depuis 2009.",
+  "A physiotherapy clinic for movement, mind and recovery - caring for Casablanca since 2009.": "Une clinique de kinésithérapie pour le mouvement, l'esprit et la récupération - au service de Casablanca depuis 2009.",
   "Clinic": "Clinique",
   "About us": "Notre histoire",
   "Our team": "Notre équipe",
@@ -222,8 +222,15 @@ window.SANA_I18N.fr = {
   "Gentle letters": "Lettres douces",
   "Join": "Rejoindre",
   "Your email address": "Votre adresse e-mail",
-  "Sana Physio & Wellness. All rights reserved. Made with care in Casablanca.": "Sana Physio & Wellness. Tous droits réservés. Fait avec soin à Casablanca.",
+  "Sana Physiotherapy. All rights reserved. Made with care in Casablanca.": "Sana Physiotherapy. Tous droits réservés. Fait avec soin à Casablanca.",
   "Privacy policy": "Politique de confidentialité",
   "Terms of care": "Conditions de soins",
-  "Accessibility": "Accessibilité"
+  "Accessibility": "Accessibilité",
+  "Prices": "Tarifs",
+  "Simple prices.": "Des tarifs simples.",
+  "See all prices": "Voir tous les tarifs",
+  "First visit": "Première visite",
+  "Follow-up": "Suivi",
+  "Massage": "Massage",
+  "Most insurance covers part of it. We check before you come - just send us your card.": "La plupart des assurances en couvrent une partie. Nous vérifions avant votre venue - envoyez-nous simplement votre carte.",
 };

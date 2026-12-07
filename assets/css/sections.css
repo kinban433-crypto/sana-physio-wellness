@@ -164,6 +164,24 @@
 .logo-strip span { font-family: var(--font-serif); font-size: clamp(1.05rem, 1.8vw, 1.4rem); color: var(--ink-soft); letter-spacing: 0.02em; transition: color 0.3s; }
 .logo-strip span:hover { color: var(--ink); }
 
+/* ---------- Price cards ---------- */
+.price-mini-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.price-mini {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 22px 20px;
+  display: grid;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.4);
+  transition: background 0.35s, transform 0.35s var(--ease);
+}
+.price-mini:hover { background: var(--white); transform: translateY(-3px); }
+.price-mini__label { font-size: 0.82rem; font-weight: 700; color: var(--ink-soft); }
+.price-mini strong { font-family: var(--font-serif); font-size: 2rem; line-height: 1; color: var(--ink); font-weight: 500; }
+.price-mini__meta { font-size: 0.75rem; color: var(--ink-soft); }
+@media (max-width: 900px) { .price-mini-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .price-mini-grid { grid-template-columns: 1fr; } }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
   .service-tiles { grid-template-columns: repeat(2, 1fr); }

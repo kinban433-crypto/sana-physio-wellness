@@ -3,7 +3,7 @@ window.SANA_I18N.ar = {
   /* Chrome */
   "Skip to content": "تخطَّ إلى المحتوى",
   "New patient sessions available this week - no referral needed.": "مواعيد متاحة هذا الأسبوع للمرضى الجدد - دون الحاجة إلى إحالة.",
-  "Physio & Wellness": "علاج طبيعي وعافية",
+  "Physiotherapy": "علاج طبيعي",
   "Home": "الرئيسية",
   "Services": "الخدمات",
   "About": "من نحن",
@@ -13,13 +13,13 @@ window.SANA_I18N.ar = {
   "Book a visit": "احجز موعدًا",
   "Book an appointment": "احجز موعدًا",
   "18 Rue Ibn Batouta, Suite 2 - Casablanca": "24 شارع ابن بطوطة، غوتييه - الدار البيضاء",
-  "Sana Physio & Wellness - Physiotherapy, Rehabilitation & Mind-Body Care in Casablanca": "سانا للعلاج الطبيعي والعافية - علاج طبيعي وتأهيل ورعاية للجسد والعقل في الدار البيضاء",
+  "Sana Physiotherapy - Physiotherapy, Rehabilitation & Mind-Body Care in Casablanca": "سانا للعلاج الطبيعي - علاج طبيعي وتأهيل ورعاية للجسد والعقل في الدار البيضاء",
 
   /* Hero */
-  "Physiotherapy - Rehabilitation - Wellness": "علاج طبيعي - تأهيل - عافية",
+  "Physiotherapy - Rehabilitation - Manual therapy": "علاج طبيعي - تأهيل - علاج يدوي",
   "Move well.": "تحرّك بسهولة.",
   "Feel whole.": "واشعر بالاكتمال.",
-  "Sana is a physiotherapy and wellness clinic where skilled hands, unhurried time and genuine human care help you recover, rebuild and feel at home in your body.": "سانا عيادة للعلاج الطبيعي والعافية، حيث تساعدك الأيدي الماهرة والوقت غير المتعجل والعناية الإنسانية الصادقة على التعافي والبناء من جديد والشعور بالراحة داخل جسدك.",
+  "Sana is a physiotherapy clinic where skilled hands, unhurried time and genuine human care help you recover, rebuild and feel at home in your body.": "سانا عيادة للعلاج الطبيعي، حيث تساعدك الأيدي الماهرة والوقت غير المتعجل والعناية الإنسانية الصادقة على التعافي والبناء من جديد والشعور بالراحة داخل جسدك.",
   "Watch our story": "شاهد قصتنا",
   "Manual therapy - Acupuncture - Mind-body care": "علاج يدوي - وخز بالإبر - رعاية للجسد والعقل",
   "Care that listens": "رعاية تُصغي",
@@ -41,8 +41,8 @@ window.SANA_I18N.ar = {
   /* Intro */
   "Welcome to Sana": "أهلًا بك في سانا",
   "Helping you achieve optimal recovery.": "نساعدك على تحقيق أفضل تعافٍ ممكن.",
-  "We combine hands-on physiotherapy with the slower, kinder side of healing - breath, touch, movement and time.": "نجمع بين العلاج الطبيعي اليدوي والجانب الأبطأ والألطف من الشفاء - التنفس واللمس والحركة والوقت.",
-  "Our team of physiotherapists, rehabilitation specialists, an acupuncturist and a mind-body counsellor share one plan for you, so nothing gets lost between appointments.": "فريقنا من أخصائيي العلاج الطبيعي والتأهيل، وأخصائية وخز بالإبر، ومرشد للجسد والعقل، يتشاركون خطة واحدة لك، حتى لا يضيع شيء بين المواعيد.",
+  "We use hands-on physiotherapy and give you time. Breath, touch, movement and rest all help you heal.": "نجمع بين العلاج الطبيعي اليدوي والجانب الأبطأ والألطف من الشفاء - التنفس واللمس والحركة والوقت.",
+  "Our physiotherapists, rehab specialists, acupuncturist and mind-body counsellor share one plan for you. Nothing gets lost between visits.": "فريقنا من أخصائيي العلاج الطبيعي والتأهيل، وأخصائية وخز بالإبر، ومرشد للجسد والعقل، يتشاركون خطة واحدة لك، حتى لا يضيع شيء بين المواعيد.",
   "45-60 minute sessions, one practitioner at a time": "جلسات من 45 إلى 60 دقيقة، ومختص واحد في كل مرة",
   "A written plan and honest timeline after the first visit": "خطة مكتوبة وجدول زمني صادق بعد الزيارة الأولى",
   "More about the clinic": "المزيد عن العيادة",
@@ -65,9 +65,9 @@ window.SANA_I18N.ar = {
   "Physiotherapy": "العلاج الطبيعي",
   "Rehabilitation": "التأهيل",
   "Mind & body": "العقل والجسد",
-  "Hands-on assessment and treatment for back, neck, joint and nerve pain - paired with the exercise that keeps the relief. We look at the whole chain, not just the spot that hurts.": "تقييم وعلاج يدوي لآلام الظهر والرقبة والمفاصل والأعصاب - مع التمارين التي تحافظ على الراحة. ننظر إلى السلسلة كاملة، لا إلى موضع الألم فقط.",
-  "Structured recovery after injury or surgery: staged strength, mobility and confidence, measured as you go. We follow your surgeon's protocol, not our impatience.": "تعافٍ منظم بعد الإصابة أو الجراحة: قوة وحركة وثقة على مراحل، تُقاس أولًا بأول. نتبع بروتوكول جراحك، لا عجلتنا.",
-  "Counselling and pain education for the fear, stress and sleep that travel with injury and long-term pain. The nervous system is part of the body too.": "إرشاد نفسي وتثقيف حول الألم من أجل الخوف والتوتر والنوم التي ترافق الإصابات والألم المزمن. الجهاز العصبي جزء من الجسد أيضًا.",
+  "We check and treat back, neck, joint and nerve pain by hand - and give you exercises that keep the relief. We look at your whole body, not just the sore spot.": "تقييم وعلاج يدوي لآلام الظهر والرقبة والمفاصل والأعصاب - مع التمارين التي تحافظ على الراحة. ننظر إلى السلسلة كاملة، لا إلى موضع الألم فقط.",
+  "Recovery after injury or surgery, step by step: strength, movement and confidence, measured as you go. We follow your surgeon's plan.": "تعافٍ منظم بعد الإصابة أو الجراحة: قوة وحركة وثقة على مراحل، تُقاس أولًا بأول. نتبع بروتوكول جراحك، لا عجلتنا.",
+  "Talk and learning about pain for the fear, stress and sleep that come with injury and long-term pain. Your nervous system is part of your body too.": "إرشاد نفسي وتثقيف حول الألم من أجل الخوف والتوتر والنوم التي ترافق الإصابات والألم المزمن. الجهاز العصبي جزء من الجسد أيضًا.",
   "Learn more about our care": "اعرف المزيد عن رعايتنا",
 
   /* Services tiles */
@@ -146,9 +146,9 @@ window.SANA_I18N.ar = {
 
   /* About split */
   "About Sana": "عن سانا",
-  "Time-tested care, quietly delivered.": "رعاية مجرّبة، تُقدَّم بهدوء.",
-  "We focus on restoring function and reducing pain - with people who know your name. Movement, hands-on care and honest conversation, in whatever mix your recovery needs.": "نركز على استعادة الوظيفة وتخفيف الألم - مع أشخاص يعرفون اسمك. الحركة والعلاج اليدوي والحوار الصادق، بالمزيج الذي يحتاجه تعافيك.",
-  "Since 2009 our practitioners have combined evidence-led physiotherapy with the human side of healing. One shared plan, written with you, reviewed as you go.": "منذ 2009 يجمع ممارسونا بين العلاج الطبيعي القائم على الأدلة والجانب الإنساني من الشفاء. خطة واحدة مشتركة، تُكتب معك وتُراجع مع تقدمك.",
+  "Care that works, given calmly.": "رعاية مجرّبة، تُقدَّم بهدوء.",
+  "We help you move and feel better - with people who know your name. Movement, hands-on care and honest talk, in the mix your recovery needs.": "نركز على استعادة الوظيفة وتخفيف الألم - مع أشخاص يعرفون اسمك. الحركة والعلاج اليدوي والحوار الصادق، بالمزيج الذي يحتاجه تعافيك.",
+  "Since 2009 we have combined proven physiotherapy with the human side of healing. One shared plan, written with you and reviewed as you go.": "منذ 2009 يجمع ممارسونا بين العلاج الطبيعي القائم على الأدلة والجانب الإنساني من الشفاء. خطة واحدة مشتركة، تُكتب معك وتُراجع مع تقدمك.",
   "Expert physiotherapy": "علاج طبيعي متخصص",
   "Rehabilitation programs": "برامج التأهيل",
   "Learn more about us": "اعرف المزيد عنا",
@@ -210,7 +210,7 @@ window.SANA_I18N.ar = {
   "Demo form - nothing leaves your browser.": "نموذج تجريبي - لا شيء يغادر متصفحك.",
 
   /* Footer */
-  "A physiotherapy and wellness clinic for movement, mind and recovery - caring for Casablanca since 2009.": "عيادة للعلاج الطبيعي والعافية من أجل الحركة والعقل والتعافي - تخدم الدار البيضاء منذ 2009.",
+  "A physiotherapy clinic for movement, mind and recovery - caring for Casablanca since 2009.": "عيادة للعلاج الطبيعي من أجل الحركة والعقل والتعافي - تخدم الدار البيضاء منذ 2009.",
   "Clinic": "العيادة",
   "About us": "من نحن",
   "Our team": "فريقنا",
@@ -222,8 +222,15 @@ window.SANA_I18N.ar = {
   "Gentle letters": "رسائل لطيفة",
   "Join": "انضم",
   "Your email address": "بريدك الإلكتروني",
-  "Sana Physio & Wellness. All rights reserved. Made with care in Casablanca.": "سانا للعلاج الطبيعي والعافية. جميع الحقوق محفوظة. صُنع بعناية في الدار البيضاء.",
+  "Sana Physiotherapy. All rights reserved. Made with care in Casablanca.": "سانا للعلاج الطبيعي. جميع الحقوق محفوظة. صُنع بعناية في الدار البيضاء.",
   "Privacy policy": "سياسة الخصوصية",
   "Terms of care": "شروط الرعاية",
-  "Accessibility": "إمكانية الوصول"
+  "Accessibility": "إمكانية الوصول",
+  "Prices": "الأسعار",
+  "Simple prices.": "أسعار بسيطة.",
+  "See all prices": "عرض كل الأسعار",
+  "First visit": "الزيارة الأولى",
+  "Follow-up": "متابعة",
+  "Massage": "تدليك",
+  "Most insurance covers part of it. We check before you come - just send us your card.": "تغطي معظم شركات التأمين جزءًا منها. نتحقق قبل مجيئك - أرسل لنا بطاقتك فقط.",
 };
