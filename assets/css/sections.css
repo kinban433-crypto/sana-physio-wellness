@@ -1,0 +1,201 @@
+/* =========================================================
+   Sana - sections.css
+   Components for the long-form home page
+   ========================================================= */
+
+/* ---------- Hero slider ---------- */
+.hero-slider {
+  position: relative;
+  min-height: clamp(560px, 84vh, 780px);
+  display: grid;
+  overflow: hidden;
+  background: var(--olive-deep);
+}
+.hero-slide {
+  grid-area: 1 / 1;
+  position: relative;
+  display: grid;
+  align-items: end;
+  padding: clamp(84px, 12vh, 140px) 0 clamp(84px, 10vh, 120px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s var(--ease), visibility 0.8s;
+}
+.hero-slide.is-active { opacity: 1; visibility: visible; z-index: 1; }
+.hero-slide__bg { position: absolute; inset: 0; z-index: -2; }
+.hero-slide__bg img { width: 100%; height: 100%; object-fit: cover; }
+.hero-slide__bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(42, 51, 36, 0.35) 0%, rgba(42, 51, 36, 0.62) 62%, rgba(42, 51, 36, 0.78) 100%);
+}
+.hero-slide .container { width: min(var(--container), calc(100% - 2 * var(--gutter))); margin-inline: auto; }
+.hero-slide__content { max-width: 720px; color: var(--sand); }
+.hero-slide__content h1 { color: var(--sand); font-size: clamp(3rem, 6.6vw, 5.6rem); }
+.hero-slide__content .eyebrow { color: var(--blush); }
+.hero-slide__content .eyebrow::before { background: var(--blush); }
+.hero-slide__content p { color: rgba(246, 239, 230, 0.82); max-width: 52ch; margin-top: 18px; }
+.hero-slide__actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.hero-slider__controls {
+  position: absolute;
+  left: 0; right: 0; bottom: 24px;
+  z-index: 5;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 20px;
+}
+.hero-slider__dots { display: flex; gap: 8px; }
+.hero-slider__dot {
+  width: 30px; height: 3px;
+  border: 0; border-radius: 99px;
+  background: rgba(246, 239, 230, 0.35);
+  transition: width 0.3s, background 0.3s;
+}
+.hero-slider__dot.is-active { background: var(--sand); width: 46px; }
+.hero-slider__arrows { display: flex; gap: 8px; }
+.hero-slider__arrow { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(246, 239, 230, 0.35); background: transparent; color: var(--sand); display: grid; place-items: center; transition: background 0.3s, color 0.3s; }
+.hero-slider__arrow:hover { background: var(--sand); color: var(--ink); }
+.hero-slider__count { color: rgba(246, 239, 230, 0.7); font-size: 0.8rem; letter-spacing: 0.12em; font-variant-numeric: tabular-nums; }
+
+/* ---------- Appointment strip ---------- */
+.appointment-strip { background: var(--clay); color: var(--cream); }
+.appointment-strip__inner {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr auto;
+  gap: clamp(20px, 4vw, 48px);
+  align-items: center;
+  padding-block: clamp(22px, 3vw, 30px);
+}
+.appointment-strip h3 { color: var(--cream); font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+.appointment-strip p { font-size: 0.85rem; color: rgba(251, 248, 242, 0.82); margin-top: 4px; }
+.appointment-strip__phones { display: grid; gap: 4px; font-size: 0.9rem; }
+.appointment-strip__phones a { display: flex; align-items: center; gap: 8px; }
+.appointment-strip .btn--light:hover { color: var(--ink); }
+
+/* ---------- Intro block ---------- */
+.intro-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 5vw, 64px); align-items: center; padding-block: clamp(32px, 5vw, 56px); }
+.intro-row + .intro-row { border-top: 1px solid var(--line); }
+.intro-row--media-right .intro-row__media { order: 2; }
+.intro-row__media .media { aspect-ratio: 4 / 3.4; }
+.intro-row h2 { margin-top: 0; }
+.intro-row .lead { margin-top: 14px; }
+
+.hours-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-md); padding: clamp(22px, 3vw, 30px); display: grid; gap: 14px; }
+.hours-card h3 { font-size: 1.3rem; }
+.hours-card .hours { font-size: 0.9rem; }
+.hours-card .hours li { border-color: var(--line); }
+.hours-card .hours li.is-today { color: var(--clay); }
+.studio-card { display: grid; gap: 16px; }
+.studio-card .media { aspect-ratio: 16 / 9; }
+.studio-card__meta { display: flex; gap: 10px; align-items: flex-start; font-size: 0.88rem; color: var(--ink-soft); }
+.studio-card__meta .ico { color: var(--olive); margin-top: 4px; }
+
+/* ---------- Approach tabs ---------- */
+.approach { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.approach .tabs__list { border-bottom: 0; padding-bottom: 0; }
+.approach .media { aspect-ratio: 4 / 4.4; }
+
+/* ---------- Service tiles ---------- */
+.service-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.service-tile {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: grid;
+  aspect-ratio: 3 / 3.6;
+  isolation: isolate;
+  color: var(--cream);
+}
+.service-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 0.7s var(--ease); }
+.service-tile:hover img { transform: scale(1.05); }
+.service-tile::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(42, 51, 36, 0) 35%, rgba(42, 51, 36, 0.85) 100%); }
+.service-tile__body { align-self: end; padding: 20px; display: grid; gap: 6px; }
+.service-tile h3 { color: var(--cream); font-size: 1.3rem; }
+.service-tile span { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(251, 248, 242, 0.75); display: inline-flex; gap: 6px; align-items: center; }
+.service-tile__num { position: absolute; top: 16px; left: 18px; font-size: 0.7rem; letter-spacing: 0.14em; color: rgba(251, 248, 242, 0.8); }
+
+/* ---------- Why choose ---------- */
+.why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.why-card { border: 1px solid var(--line); border-radius: var(--radius-md); padding: 24px 20px; display: grid; gap: 12px; align-content: start; background: rgba(255, 255, 255, 0.35); transition: background 0.35s, transform 0.35s var(--ease); }
+.why-card:hover { background: var(--white); transform: translateY(-4px); }
+.why-card__num { font-family: var(--font-serif); font-size: 1.9rem; color: var(--clay); line-height: 1; }
+.why-card h3 { font-size: 1.15rem; }
+.why-card p { font-size: 0.84rem; color: var(--ink-soft); }
+
+/* ---------- FAQ 3-col ---------- */
+.faq-grid { display: grid; grid-template-columns: 0.8fr 1.3fr 0.9fr; gap: clamp(24px, 4vw, 48px); align-items: start; }
+.faq-grid .media { aspect-ratio: 3 / 4; }
+
+/* ---------- Case studies grid ---------- */
+.case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.case-tile { position: relative; border-radius: var(--radius-md); overflow: hidden; aspect-ratio: 3 / 4; isolation: isolate; color: var(--cream); }
+.case-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 0.7s var(--ease); }
+.case-tile:hover img { transform: scale(1.04); }
+.case-tile::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(42, 51, 36, 0.05) 40%, rgba(42, 51, 36, 0.88) 100%); }
+.case-tile__body { position: absolute; left: 0; right: 0; bottom: 0; padding: 20px; display: grid; gap: 6px; }
+.case-tile__body .tag { justify-self: start; background: rgba(251, 248, 242, 0.16); color: var(--cream); }
+.case-tile h3 { color: var(--cream); font-size: 1.2rem; }
+.case-tile p { font-size: 0.78rem; color: rgba(251, 248, 242, 0.75); }
+
+/* ---------- Testimonials band ---------- */
+.testi-band { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.testi-band .media { aspect-ratio: 4 / 3.6; }
+.testi-band .testimonial { max-width: none; }
+
+/* ---------- Blog rows ---------- */
+.post-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+.post-mini { display: grid; grid-template-columns: 120px 1fr; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.post-mini .media { aspect-ratio: 1; border-radius: var(--radius-sm); }
+.post-mini h3 { font-size: 1.02rem; line-height: 1.2; }
+.post-mini span { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
+
+/* ---------- Booking band ---------- */
+.booking { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; }
+.booking__form { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(24px, 4vw, 38px); }
+
+/* ---------- Logo strip ---------- */
+.logo-strip { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding-block: clamp(20px, 3vw, 30px); border-block: 1px solid var(--line); }
+.logo-strip span { font-family: var(--font-serif); font-size: clamp(1.05rem, 1.8vw, 1.4rem); color: var(--ink-soft); letter-spacing: 0.02em; transition: color 0.3s; }
+.logo-strip span:hover { color: var(--ink); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1080px) {
+  .service-tiles { grid-template-columns: repeat(2, 1fr); }
+  .why-grid { grid-template-columns: repeat(2, 1fr); }
+  .case-grid { grid-template-columns: repeat(2, 1fr); }
+  .post-row { grid-template-columns: 1fr 1fr; }
+  .faq-grid { grid-template-columns: 1fr 1.4fr; }
+  .faq-grid .media:last-child { display: none; }
+}
+@media (max-width: 900px) {
+  .appointment-strip__inner { grid-template-columns: 1fr; justify-items: start; }
+  .intro-row, .approach, .testi-band, .booking { grid-template-columns: 1fr; }
+  .intro-row--media-right .intro-row__media { order: 0; }
+  .post-row { grid-template-columns: 1fr; }
+  .faq-grid { grid-template-columns: 1fr; }
+  .faq-grid .media { display: none; }
+}
+@media (max-width: 640px) {
+  .service-tiles, .why-grid, .case-grid { grid-template-columns: 1fr; }
+  .hero-slider { min-height: 560px; }
+  .hero-slider__count { display: none; }
+}
+
+/* =========================================================
+   Unslop pass - craft overrides
+   ========================================================= */
+.eyebrow {
+  text-transform: none;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.btn { font-weight: 600; letter-spacing: 0; }
+.tag { text-transform: none; letter-spacing: 0.02em; font-weight: 600; }
+.marquee__item { font-style: normal; }
+.hero-slide__content h1 em,
+.hero__title em { font-style: normal; color: inherit; }
+.post-mini span,
+.service-tile span,
+.hero-slider__count { text-transform: none; letter-spacing: 0.06em; }
+

@@ -1,0 +1,111 @@
+/* =========================================================
+   Sana - rtl.css
+   Arabic typography and right-to-left layout mirrors
+   ========================================================= */
+
+/* ---------- Arabic type ---------- */
+html[lang="ar"] body {
+  font-family: "Readex Pro", var(--font-sans);
+  line-height: 1.75;
+}
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] .display,
+html[lang="ar"] .brand__name {
+  font-family: "Noto Naskh Arabic", var(--font-serif);
+  line-height: 1.35;
+  font-weight: 600;
+}
+html[lang="ar"] * {
+  letter-spacing: 0 !important;
+}
+html[lang="ar"] .hero-slide__content h1 {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+}
+html[lang="ar"] .btn { font-weight: 500; }
+
+/* Language switcher */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  padding: 3px;
+}
+.lang-switch button {
+  border: 0;
+  background: transparent;
+  border-radius: var(--radius-pill);
+  padding: 6px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  transition: background 0.25s, color 0.25s;
+}
+.lang-switch button:hover { color: var(--ink); }
+.lang-switch button.is-active { background: var(--olive); color: var(--sand); }
+
+/* ---------- Directional mirrors ---------- */
+[dir="rtl"] .marquee__track { animation-direction: reverse; }
+
+/* directional arrow icons */
+[dir="rtl"] .link-arrow .ico,
+[dir="rtl"] .btn .ico,
+[dir="rtl"] .service-card__link .ico,
+[dir="rtl"] .post-card__link .ico,
+[dir="rtl"] .service-tile .ico,
+[dir="rtl"] .hero-slider__arrow .ico,
+[dir="rtl"] .slider__btn .ico {
+  transform: scaleX(-1);
+}
+
+/* accordion */
+[dir="rtl"] .acc-panel__inner { padding: 0 60px 28px 4px; }
+
+/* keep sliders mechanically LTR, text inside stays RTL */
+[dir="rtl"] .slider__track { direction: ltr; }
+[dir="rtl"] .slider__track .slide { direction: rtl; }
+
+/* floating cards flip sides */
+[dir="rtl"] .hero__visual .float-card--a { left: auto; right: -6%; }
+[dir="rtl"] .hero__visual .float-card--b { right: auto; left: -4%; }
+[dir="rtl"] .hero__badge { right: auto; left: 5%; }
+
+/* timeline */
+[dir="rtl"] .timeline { border-left: 0; border-right: 1px solid var(--line-strong); margin-left: 0; margin-right: 8px; }
+[dir="rtl"] .timeline__item { padding: 0 32px 32px 0; }
+[dir="rtl"] .timeline__item:last-child { padding-bottom: 0; }
+[dir="rtl"] .timeline__item::before { left: auto; right: -6px; }
+
+/* tables */
+[dir="rtl"] .price-table th,
+[dir="rtl"] .price-table td { text-align: right; }
+[dir="rtl"] .price-table th:last-child,
+[dir="rtl"] .price-table td:last-child { text-align: left; }
+
+/* mobile menu */
+[dir="rtl"] .mobile-menu a.menu-link { flex-direction: row-reverse; }
+
+/* newsletter input keeps LTR for email */
+[dir="rtl"] .newsletter input,
+[dir="rtl"] .field input[type="email"],
+[dir="rtl"] .field input[type="tel"] {
+  direction: ltr;
+  text-align: end;
+}
+
+/* form placeholders stay readable */
+[dir="rtl"] .field input,
+[dir="rtl"] .field select,
+[dir="rtl"] .field textarea { text-align: right; }
+
+@media (max-width: 900px) {
+  .header__actions .lang-switch { display: inline-flex; }
+}
+@media (max-width: 640px) {
+  .lang-switch button { padding: 5px 7px; font-size: 0.66rem; }
+}
