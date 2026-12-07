@@ -149,11 +149,6 @@ h1, h2, h3, h4, .display {
 .link-arrow:hover { border-color: var(--ink); gap: 12px; }
 
 /* ---------- Header ---------- */
-.topbar { background: var(--olive-deep); color: rgba(246, 239, 230, 0.88); font-size: 0.78rem; letter-spacing: 0.04em; }
-.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 38px; padding-block: 7px; }
-.topbar a { display: inline-flex; align-items: center; gap: 7px; }
-.topbar a:hover { color: var(--white); }
-.topbar__right { display: flex; align-items: center; gap: 22px; }
 
 .header {
   position: sticky; top: 0; z-index: 100;
@@ -629,9 +624,7 @@ h1, h2, h3, h4, .display {
   .nav, .header__actions .btn { display: none; }
   .nav-toggle { display: inline-flex; }
   .split, .hero__grid { grid-template-columns: 1fr; }
-  .topbar__inner > span { display: none; }
-  .topbar__inner { justify-content: center; }
-  .gallery-strip { grid-template-columns: 1fr 1fr; }
+      .gallery-strip { grid-template-columns: 1fr 1fr; }
   .gallery-strip .media:nth-child(3) { display: none; }
   .service-row { grid-template-columns: 1fr; }
   .service-row:nth-child(even) .service-row__media { order: 0; }
