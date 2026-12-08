@@ -8,6 +8,7 @@
   "use strict";
 
   var STORAGE_KEY = "sana-lang";
+  var DEFAULT_LANG = "fr";
   var dict = window.SANA_I18N || {};
   var originals = new WeakMap(); // text node -> original English value
   var attrOriginals = new WeakMap(); // element -> { attr: original }
@@ -120,8 +121,7 @@
   function init() {
     var saved = null;
     try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
-    if (saved && saved !== "en") apply(saved);
-    else updateSwitchers("en");
+    apply(saved || DEFAULT_LANG);
 
     document.addEventListener("click", function (e) {
       var btn = e.target.closest ? e.target.closest("[data-lang]") : null;
