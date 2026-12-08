@@ -615,6 +615,8 @@ h1, h2, h3, h4, .display {
 [data-reveal="right"] { transform: translateX(30px); }
 [data-reveal="scale"] { transform: scale(0.94); }
 [data-reveal].is-visible { opacity: 1; transform: none; }
+/* When GSAP drives the reveals, drop the CSS transition so the two never fight */
+html.gsap-ready [data-reveal] { opacity: 1; transform: none; transition: none; }
 @media (max-width: 900px) {
   /* vertical-only entrance on narrow screens: horizontal offsets widen the page */
   [data-reveal="left"], [data-reveal="right"] { transform: translateY(24px); }

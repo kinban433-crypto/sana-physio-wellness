@@ -42,9 +42,11 @@
     });
   }
 
-  /* Reveal on scroll */
+  /* Reveal on scroll (GSAP in scroll.js takes over when available) */
+  var gsapReveal = !!(window.gsap && window.ScrollTrigger) &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var revealEls = document.querySelectorAll("[data-reveal]");
-  if ("IntersectionObserver" in window && revealEls.length) {
+  if (!gsapReveal && "IntersectionObserver" in window && revealEls.length) {
     var revealObserver = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
