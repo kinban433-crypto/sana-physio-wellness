@@ -1,0 +1,191 @@
+/* =========================================================
+   Sana - design-pass.css
+   Final redline layer, loaded last. Four-size type scale,
+   quiet labels, a spread hero, a simple header and the
+   short preloader.
+   ========================================================= */
+
+/* ---------- 1. One type scale: display / heading / body / small ---------- */
+:root {
+  --fs-display: clamp(2.6rem, 6.2vw, 4.8rem);
+  --fs-heading: clamp(1.55rem, 2.8vw, 2.2rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.8rem;
+}
+
+body {
+  font-size: var(--fs-body);
+  line-height: 1.6;
+}
+
+/* everything sits on the body size unless it is one of the three levels */
+body *:not(svg *) { font-size: var(--fs-body) !important; }
+
+/* display */
+h1,
+.display-xl,
+.display-lg,
+.hero__title,
+.hero-slide__content h1,
+.page-hero h1,
+.contact-card h2 {
+  font-size: var(--fs-display) !important;
+  line-height: 1.04;
+}
+html[lang="ar"] .hero-slide__content h1 { font-size: clamp(2.2rem, 5vw, 3.8rem) !important; line-height: 1.4; }
+
+/* heading */
+h2,
+.display-md,
+.testimonial__quote,
+.stat__value,
+.price-card__amount,
+.step__num {
+  font-size: var(--fs-heading) !important;
+  line-height: 1.2;
+}
+.testimonial__quote { line-height: 1.35; }
+
+/* small */
+small,
+.small,
+.tag,
+.pill,
+.lang-switch button,
+.post-card__meta,
+.post-card__link,
+.post-card p,
+.case-card p,
+.case-card__meta,
+.case-card__stats div,
+.case-card__stats strong,
+.team-card p,
+.service-card p,
+.step p,
+.acc-panel__inner,
+.acc-num,
+.service-row__num,
+.service-row__meta div,
+.stat__label,
+.footer__title,
+.footer__links,
+.footer__contact,
+.breadcrumbs,
+.form-msg,
+.field label,
+.field .error,
+.checkbox,
+.brand__tag,
+.avatar,
+.testimonial__author span,
+.price-table th,
+.price-table .muted,
+.studio-card__meta,
+.hours,
+.hours-card .hours,
+.contact-card__item strong,
+.contact-card__item a,
+.contact-card__item span,
+.why-card__num,
+.logo-strip span {
+  font-size: var(--fs-small) !important;
+}
+
+/* fractions of a heading stay relative to it */
+.stat__value sup,
+.price-card__amount small { font-size: 0.45em !important; }
+
+/* the wordmark keeps its own size, it is the logo */
+.brand__name { font-size: 1.45rem !important; }
+
+/* ---------- 2. Quiet labels: sentence case, no wide tracking ---------- */
+.tag,
+.stat__label,
+.brand__tag,
+.service-row__num,
+.post-card__link,
+.post-card__meta,
+.case-card__meta,
+.case-card__stats div,
+.price-table th,
+.footer__title,
+.acc-num,
+.breadcrumbs,
+.contact-card__item strong {
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+}
+
+/* ---------- 3. Header: logo, links, language. Nothing else ---------- */
+.header__inner { min-height: 64px; }
+.lang-switch {
+  border: 0;
+  padding: 0;
+  gap: 12px;
+}
+.lang-switch button {
+  padding: 8px 2px;
+  border-radius: 0;
+  background: transparent;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  min-height: 40px;
+}
+.lang-switch button.is-active {
+  background: transparent;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.mobile-menu .lang-switch { gap: 16px; }
+.mobile-menu .lang-switch button { min-height: 44px; padding: 10px 4px; }
+
+/* ---------- 4. Hero: spread the title, text and actions ---------- */
+.hero-slide__content {
+  max-width: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  column-gap: clamp(24px, 5vw, 72px);
+  align-items: end;
+}
+.hero-slide__content h1 { grid-column: 1; grid-row: 1 / span 2; align-self: end; margin: 0; }
+.hero-slide__content p { grid-column: 2; grid-row: 1; align-self: end; margin: 0; max-width: none; }
+.hero-slide__actions { grid-column: 2; grid-row: 2; margin-top: 24px; }
+
+@media (max-width: 900px) {
+  .hero-slide__content { grid-template-columns: minmax(0, 1fr); }
+  .hero-slide__content h1,
+  .hero-slide__content p,
+  .hero-slide__actions { grid-column: 1; grid-row: auto; }
+  .hero-slide__content p { margin-top: 16px; }
+  /* text first, media after it */
+  .intro-row__media { order: 2; }
+}
+
+@media (max-width: 640px) {
+  .hero-slider { min-height: 470px; }
+  .hero-slide { padding: 48px 0 76px; }
+}
+
+/* ---------- 5. Short preloader ---------- */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: var(--sand);
+  color: var(--olive);
+  pointer-events: none;
+  animation: preloader-out 0.45s ease 0.6s forwards;
+}
+.preloader svg { width: 30px; height: 50px; }
+@keyframes preloader-out {
+  to { opacity: 0; visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .preloader { display: none; }
+}

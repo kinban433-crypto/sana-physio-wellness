@@ -12,9 +12,14 @@
   <link rel="stylesheet" href="assets/css/styles.css?v=8">
   <link rel="stylesheet" href="assets/css/sections.css?v=6">
   <link rel="stylesheet" href="assets/css/rtl.css?v=3">
+  <link rel="stylesheet" href="assets/css/design-pass.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="preloader" aria-hidden="true">
+    <svg viewBox="266 26 132 214" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="306" cy="168" r="15"/><path d="M306 183 C 300 205, 288 220, 278 240 C 272 253, 272 268, 280 280"/><path d="M297 200 C 315 196, 330 184, 340 164 C 346 152, 348 140, 346 128"/><path d="M296 205 C 300 222, 296 238, 286 250"/><path d="M346 128 C 330 118, 320 96, 326 72 C 344 82, 354 106, 346 128 Z"/><path d="M346 128 C 362 118, 372 96, 366 72 C 348 82, 338 106, 346 128 Z"/><path d="M318 44 A 44 44 0 0 1 374 76" stroke-width="7" opacity="0.85"/><path d="M312 60 A 32 32 0 0 1 356 88" stroke-width="6" opacity="0.6"/></svg>
+  </div>
 
   <header class="header">
     <div class="container header__inner">
@@ -42,9 +47,7 @@
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" data-lang="ar" aria-pressed="false">AR</button>
         </div>
-        <a class="btn btn--sm" href="contact.html">Book a session
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-        </a>
+
         <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -76,7 +79,6 @@
         <div class="hero-slide__bg"><img src="assets/img/hero-work.jpg" alt="Hands-on physiotherapy treatment at Sana" loading="eager"></div>
         <div class="container">
           <div class="hero-slide__content">
-            <span class="eyebrow">Physiotherapy &middot; Rehabilitation &middot; Manual therapy</span>
             <h1>Move well.<br>Feel whole.</h1>
             <p>Sana is a physiotherapy clinic where skilled hands, unhurried time and genuine human care help you recover, rebuild and feel at home in your body.</p>
             <div class="hero-slide__actions">
@@ -84,8 +86,8 @@
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
               </a>
               <a class="btn btn--outline-light" href="about.html">
-                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4V8Z"/></svg>
-                Watch our story
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+                About us
               </a>
             </div>
           </div>
@@ -96,7 +98,6 @@
         <div class="hero-slide__bg"><img src="assets/img/treatment-1.jpg" alt="Hands-on physiotherapy treatment at Sana" loading="lazy"></div>
         <div class="container">
           <div class="hero-slide__content">
-            <span class="eyebrow">Manual therapy &middot; Acupuncture &middot; Mind-body care</span>
             <h1>Care that listens<br>before it treats.</h1>
             <p>Longer appointments, one practitioner at a time and a plan you actually understand. That is the Sana way - and it has been since 2009.</p>
             <div class="hero-slide__actions">
@@ -113,7 +114,6 @@
         <div class="hero-slide__bg"><img src="assets/img/clinic-room-2.jpg" alt="The light-filled Sana clinic interior" loading="lazy"></div>
         <div class="container">
           <div class="hero-slide__content">
-            <span class="eyebrow">Casablanca &middot; Rue Ibn Batouta</span>
             <h1>A calmer kind<br>of recovery.</h1>
             <p>Light-filled rooms, quiet hands and a team that treats the whole person - body, mind and the life around it.</p>
             <div class="hero-slide__actions">
@@ -133,7 +133,6 @@
             <button class="hero-slider__dot" type="button" aria-label="Slide 2"></button>
             <button class="hero-slider__dot" type="button" aria-label="Slide 3"></button>
           </div>
-          <span class="hero-slider__count" aria-hidden="true">01 / 03</span>
         </div>
         <div class="hero-slider__arrows">
           <button class="hero-slider__arrow" type="button" data-hero-prev aria-label="Previous slide">
@@ -173,7 +172,6 @@
         <!-- 3a. about row -->
         <div class="intro-row">
           <div class="stack" data-reveal="left">
-            <span class="eyebrow">Welcome to Sana</span>
             <h2 class="display-lg">Helping you achieve optimal recovery.</h2>
             <p class="lead">We use hands-on physiotherapy and give you time. Breath, touch, movement and rest all help you heal.</p>
             <p class="muted">Our physiotherapists, rehab specialists, acupuncturist and mind-body counsellor share one plan for you. Nothing gets lost between visits.</p>
@@ -234,7 +232,6 @@
         <!-- 3c. approach tabs row -->
         <div class="intro-row" style="align-items:center">
           <div class="stack" data-reveal="left">
-            <span class="eyebrow">Our approach</span>
             <h2 class="display-lg">Treatments built around you, not the clock.</h2>
             <div class="tabs" data-tabs>
               <div class="tabs__list" role="tablist" aria-label="Approach details">
@@ -267,7 +264,6 @@
         <div class="intro-row" style="border-top:0;padding-top:0">
           <div class="section-head" style="grid-column:1/-1;margin-bottom:0">
             <div class="stack">
-              <span class="eyebrow">Our care</span>
               <h2 class="display-lg">Providing expert care according to need.</h2>
             </div>
             <a class="link-arrow" href="services.html">View all services
@@ -322,7 +318,6 @@
         <div class="intro-row" style="border-top:0">
           <div class="section-head" style="grid-column:1/-1;margin-bottom:0">
             <div class="stack">
-              <span class="eyebrow">Why Sana</span>
               <h2 class="display-lg">The reasons people choose us.</h2>
             </div>
             <p class="lead" style="max-width:34ch">Care is a craft. These four things are how we practise it.</p>
@@ -355,7 +350,6 @@
         <div class="intro-row" style="border-top:0;display:block">
           <div class="section-head">
             <div class="stack">
-              <span class="eyebrow">Case studies</span>
               <h2 class="display-lg">Stories from across the spectrum.</h2>
             </div>
             <a class="link-arrow" href="about.html">About our work
@@ -418,7 +412,6 @@
         <div class="intro-row" style="border-top:0">
           <div class="testi-band" style="grid-column:1/-1">
             <div class="stack" data-reveal="left">
-              <span class="eyebrow">Kind words</span>
               <h2 class="display-lg">What our clients reviewed about us.</h2>
               <div class="slider" data-slider>
                 <div class="slider__viewport">
@@ -488,7 +481,6 @@
             </div>
           </div>
           <div class="stack" data-reveal="right">
-            <span class="eyebrow">About Sana</span>
             <h2 class="display-lg">Care that works, given calmly.</h2>
             <p class="lead">We help you move and feel better - with people who know your name. Movement, hands-on care and honest talk, in the mix your recovery needs.</p>
             <p class="muted">Since 2009 we have combined proven physiotherapy with the human side of healing. One shared plan, written with you and reviewed as you go.</p>
@@ -506,7 +498,6 @@
         <div class="intro-row" style="border-top:0;display:block">
           <div class="section-head">
             <div class="stack">
-              <span class="eyebrow">More ways in</span>
               <h2 class="display-lg">Therapy that meets the moment.</h2>
             </div>
             <a class="link-arrow" href="services.html">Browse everything
@@ -561,7 +552,6 @@
         <div class="intro-row" style="border-top:0;display:block">
           <div class="section-head">
             <div class="stack">
-              <span class="eyebrow">The journal</span>
               <h2 class="display-lg">Providing excellent care according to need.</h2>
             </div>
             <a class="link-arrow" href="blog.html">All articles

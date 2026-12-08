@@ -41,7 +41,22 @@
       ease: "none",
       scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true }
     });
+    /* text reveal on load for the first slide */
+    gsap.from(".hero-slide.is-active .hero-slide__content h1", {
+      yPercent: 40, opacity: 0, duration: 1.1, ease: "power3.out", delay: 0.15
+    });
   }
+
+  /* Text reveal: headings uncover from a clipped edge as they enter */
+  document.querySelectorAll("main h2, .page-hero h1").forEach(function (heading) {
+    gsap.fromTo(heading, { clipPath: "inset(0 0 100% 0)", y: 28 }, {
+      clipPath: "inset(0 0 0% 0)",
+      y: 0,
+      duration: 0.9,
+      ease: "power3.out",
+      scrollTrigger: { trigger: heading, start: "top 88%", once: true }
+    });
+  });
 
   /* Gentle parallax on large editorial images (inside clipped .media frames) */
   document.querySelectorAll(".intro-row__media img, .split .media img, .studio-card .media img").forEach(function (img) {
