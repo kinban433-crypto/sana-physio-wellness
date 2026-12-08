@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-label="SANA - vector logo concept in bronze on plaster">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap');
+      .script { font-family: 'Great Vibes', 'Segoe Script', 'Brush Script MT', cursive; }
+    </style>
+
+    <!-- metallic bronze sweep -->
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6E4F2C"/>
+      <stop offset="0.3" stop-color="#A87C45"/>
+      <stop offset="0.5" stop-color="#E8CE9C"/>
+      <stop offset="0.68" stop-color="#B98A4E"/>
+      <stop offset="1" stop-color="#7A5A34"/>
+    </linearGradient>
+    <linearGradient id="bronzeText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A6438"/>
+      <stop offset="0.45" stop-color="#D9B878"/>
+      <stop offset="0.55" stop-color="#F0DCAE"/>
+      <stop offset="0.7" stop-color="#B98A4E"/>
+      <stop offset="1" stop-color="#6E4F2C"/>
+    </linearGradient>
+
+    <!-- warm directional light from upper left -->
+    <radialGradient id="light" cx="0.22" cy="0.18" r="1.0">
+      <stop offset="0" stop-color="#FFF6E8" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#F6E7D0" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#C9AF8F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.85">
+      <stop offset="0.55" stop-color="#8C6B45" stop-opacity="0"/>
+      <stop offset="1" stop-color="#6B4E2F" stop-opacity="0.28"/>
+    </radialGradient>
+
+    <!-- plaster wall grain -->
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="11" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="grey"/>
+      <feComponentTransfer in="grey" result="faint">
+        <feFuncA type="linear" slope="0.10"/>
+      </feComponentTransfer>
+      <feComposite in="faint" in2="SourceGraphic" operator="over"/>
+    </filter>
+    <filter id="grain2" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.18" numOctaves="4" seed="4" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="grey"/>
+      <feComponentTransfer in="grey" result="faint">
+        <feFuncA type="linear" slope="0.14"/>
+      </feComponentTransfer>
+      <feComposite in="faint" in2="SourceGraphic" operator="over"/>
+    </filter>
+
+    <!-- mark pressed into the wall: soft shadow + slight glow -->
+    <filter id="applied" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.2" flood-color="#4A3418" flood-opacity="0.35"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#FFE9C4" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- plaster wall -->
+  <rect width="640" height="760" fill="#EADBC3"/>
+  <rect width="640" height="760" fill="#E3D0B2" filter="url(#grain2)"/>
+  <rect width="640" height="760" fill="#EFE3D0" filter="url(#grain)"/>
+  <rect width="640" height="760" fill="url(#light)"/>
+  <rect width="640" height="760" fill="url(#vignette)"/>
+
+  <!-- logo mark -->
+  <g filter="url(#applied)">
+
+    <!-- icon: seated figure in flowing line-art, arm raised into leaf & aura -->
+    <g fill="none" stroke="url(#bronze)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+      <!-- head -->
+      <circle cx="306" cy="168" r="15"/>
+      <!-- back / spine down into the seat -->
+      <path d="M306 183 C 300 205, 288 220, 278 240 C 272 253, 272 268, 280 280"/>
+      <!-- crossed legs -->
+      <path d="M280 280 C 300 300, 330 304, 352 292"/>
+      <path d="M352 292 C 336 306, 310 310, 290 302"/>
+      <!-- raised arm flowing upward -->
+      <path d="M297 200 C 315 196, 330 184, 340 164 C 346 152, 348 140, 346 128"/>
+      <!-- resting arm -->
+      <path d="M296 205 C 300 222, 296 238, 286 250"/>
+
+      <!-- interlocking leaf -->
+      <path d="M346 128 C 330 118, 320 96, 326 72 C 344 82, 354 106, 346 128 Z"/>
+      <path d="M346 128 C 362 118, 372 96, 366 72 C 348 82, 338 106, 346 128 Z"/>
+
+      <!-- aura arcs -->
+      <path d="M318 44 A 44 44 0 0 1 374 76" stroke-width="3.4" opacity="0.85"/>
+      <path d="M312 60 A 32 32 0 0 1 356 88" stroke-width="3" opacity="0.6"/>
+      <circle cx="290" cy="72" r="2.2" fill="url(#bronze)" stroke="none" opacity="0.7"/>
+      <circle cx="392" cy="112" r="2.6" fill="url(#bronze)" stroke="none" opacity="0.55"/>
+    </g>
+
+    <!-- wordmark -->
+    <text x="320" y="470" text-anchor="middle" class="script" font-size="150" fill="url(#bronzeText)">SANA</text>
+  </g>
+</svg>
